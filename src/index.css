@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme{--color-ink:#080808;--color-cobalt:#0047AB;--color-lime:#C5FF3D;--color-card:#151922;--color-panel:#11141B;--color-muted:#A0A8B5;--color-paper:#F5F7FA;
+--font-display:"Space Grotesk",sans-serif;--font-sans:"Inter",sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#080808;color:#F5F7FA;font-family:var(--font-sans);overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-display)}
+:focus-visible{outline:2px solid #C5FF3D;outline-offset:3px}
+.grid-bg{background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%)}
+.card{background:#151922;border:1px solid #ffffff12;border-radius:1.25rem;transition:border-color .3s,transform .3s}
+.card:hover{border-color:#C5FF3D66}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.4rem;border-radius:9999px;font-weight:600;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@keyframes drift{50%{transform:translate(40px,-30px) scale(1.15)}}
